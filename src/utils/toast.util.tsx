@@ -2,7 +2,8 @@ import toast from 'react-hot-toast';
 import type { ToastOptions } from 'react-hot-toast';
 import TransactionHashRow from '@/components/common/TransactionHashRow';
 
-const TRANSACTION_TOAST_DURATION_MS = 4_000;
+// Issue #702 specified a 6 s read time so users can read the explorer link.
+const TRANSACTION_TOAST_DURATION_MS = 6_000;
 
 const showToast = {
 	message: (message: string, options?: ToastOptions) => {
